@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Course Registration Form</h1>
+    <form>
+        <fieldset >
+            <legend>Personal details</legend>
+                <table>
+                    <tr>
+                        <td>
+                            <label for="name">First Name</label>
+                        </td>
+                        <td>
+                            <input type="text" placeholder="Ex:Chandana" name="name" id="name"/>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="name">Surname</label>
+                        </td>
+                        <td><input type="text" placeholder="Ex:S" name="name" id="name" />
+                        </td>
+                    </tr>
+                    <tr> 
+                        <td><label for="Mobno">Mobile number</label></td>
+                        <td><input  type="tel" placeholder="Ex:9087987786" required name="Mobno" id="Mobno"/></td>
+                    </tr>
+                    <tr>
+                        <td><label for="Email">Email ID</label></td>
+                        <td><input type="email" placeholder="Ex:chans@gmail.com" name="Email" id="Email"/></td>
+                    </tr>
+                    <tr>
+                        <td> <label for="password">Password</label></td>
+                        <td><input type="password" placeholder="min 8 characters" name="password" id="password" required/>
+                        </td>
+                    </tr>
+                     <tr>  
+                        <td><label for="conpassword">Confirm Password</label></td>
+                        <td><input type="password" placeholder="min 8 characters" name="conpassword" id="conpassword" required/></td>
+                    </tr> 
+                    <tr>
+                        <td><label for="dob">DOB</label></td>
+                        <td><input type="date" value="dob"/></td>
+                    </tr>
+                    <tr>
+                        <td><label for="age">Age</label></td>
+                        <td><input type="number" value="number"/></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="gender">Gender</label>
+                        </td>
+                        <td>
+                            <input type="radio" name="gender" id="gender"/><label>Male</label>
+                            <input type="radio" name="gender" id="gender" /><label>Female</label>
+                            <input type="radio" name="gender" id="gender" /><label>Others</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="Selection">Select Country</label>
+                        </td>
+                        <td>
+                            <select name="" id=""> 
+                            <option value=""> INDIA </option>
+                            <option value=""> USA </option>
+                            <option value="">RUSSIA</option></select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label for="upload">Upload Picture</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><input type="file" /></td>
+                    </tr>
+                    <tr>
+                        <td>
+                             <input type="reset"/>
+                        </td>
+                    </tr>
+                </table>  
+        </fieldset>
+<fieldset>
+            <legend>Course Details</legend>
+                        <label for="Selection">Select course</label>
+                        <select>
+                            <option>Python full stack</option>
+                            <option>Core Java</option>
+                            <option>Web development</option>
+                        </select><br>
+                            <label for="delivery mode"> Delivery Mode</label>
+                            <input type="radio" name="delivery mode" value="ON"/><label>ONLINE</label>
+                            <input type="radio" name="delivery mode" value="OFF"/><label>OFFLINE</label>
+                            <br>
+                 <label for="name">INSTITUTE NAME:</label>
+                <input type="text" readonly value="TAP ACADEMY"/><br>
+                <label for="text">Choose your present coding Knowledge level:</label><br>
+                    <input type="range"/><br>
+                    <label for="">Comments</label><br>
+                    <textarea cols="45" rows="6"></textarea>
+        </fieldset>
+        <input type="submit"/>
+    </form>
+</body>
+</html>
